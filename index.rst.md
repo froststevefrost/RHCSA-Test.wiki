@@ -6,13 +6,13 @@ Contents:
 .. toctree::
    :maxdepth: 2
 
-   readme
-   lab setup
-   usage
-   contributing
-   authors
-   history
-
+   readme  
+   lab setup  
+   usage  
+   contributing  
+   authors  
+   history  
+  
 Indices and tables
 ==================
 
