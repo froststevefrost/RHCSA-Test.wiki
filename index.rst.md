@@ -3,15 +3,15 @@ Welcome to the RHCSA-Test documentation
 
 Contents:
 
-.. toctree::
-   :maxdepth: 2
-
-   readme  
-   lab setup  
-   usage  
-   contributing  
-   authors  
-   history  
+    .. toctree::
+    :maxdepth: 2
+    
+    readme  
+    lab setup  
+    usage  
+    contributing  
+    authors  
+    history  
   
 Indices and tables
 ==================
