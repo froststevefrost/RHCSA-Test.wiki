@@ -7,9 +7,8 @@ Contents:
    :maxdepth: 2
 
    readme
-   installation
+   lab setup
    usage
-   modules
    contributing
    authors
    history
